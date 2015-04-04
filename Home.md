@@ -1,3 +1,3 @@
 Welcome to the lds.org-api-documentation wiki!
 
-[Mobile Api](mobile-api)
+See <https://lds.io> and <https://github.com/LDSorg/lds.org/wiki>
